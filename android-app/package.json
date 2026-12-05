@@ -1,0 +1,16 @@
+{
+  "name": "karaoke-box-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Karaoke Box as an Android app (Capacitor). The app itself is ../karaoke.html, copied to www/index.html.",
+  "scripts": {
+    "copy-web": "node -e \"const fs=require('fs');fs.mkdirSync('www',{recursive:true});fs.copyFileSync('../karaoke.html','www/index.html')\"",
+    "sync": "npm run copy-web && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  }
+}

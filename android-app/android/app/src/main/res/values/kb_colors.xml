@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The app's background color (the same as "bg" in karaoke.html): used for the splash screen
+         and the strips behind the status bar and navigation bar. -->
+    <color name="kb_bg">#0A0C14</color>
+</resources>

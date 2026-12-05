@@ -1,0 +1,40 @@
+# Built app: attach KaraokeBox.apk to a GitHub release instead of committing it
+*.apk
+*.aab
+
+# Android app: installed packages, the build log, and the copy of karaoke.html made by "npm run sync"
+# (android-app/android/.gitignore covers the Android build files and local.properties)
+android-app/node_modules/
+android-app/build.log
+android-app/www/
+
+# Karaoke songs, videos and SoundFonts are usually copyrighted: keep your library out of the repository
+*.mid
+*.midi
+*.kar
+*.rmi
+*.cdg
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.oga
+*.opus
+*.flac
+*.wav
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.m4v
+*.sf2
+*.zip
+# ...except the example number and score clips
+!Sounds/*.wav
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

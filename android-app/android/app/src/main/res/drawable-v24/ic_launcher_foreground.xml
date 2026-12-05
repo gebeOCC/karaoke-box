@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Karaoke Box logo: a pink microphone with blue sound waves (adaptive-icon foreground, 108 dp).
+     Everything sits inside the central 66 dp "safe zone", so no launcher mask cuts it off. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.74"
+        android:scaleY="0.74"
+        android:translateY="1">
+        <!-- sound waves -->
+        <path
+            android:pathData="M75.3,29.1 A26,26 0 0 1 75.3,58.9 M32.7,29.1 A26,26 0 0 0 32.7,58.9"
+            android:strokeWidth="4"
+            android:strokeColor="#2EC8FF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M81,25.1 A33,33 0 0 1 81,62.9 M27,25.1 A33,33 0 0 0 27,62.9"
+            android:strokeAlpha="0.55"
+            android:strokeWidth="4"
+            android:strokeColor="#2EC8FF"
+            android:strokeLineCap="round" />
+        <!-- holder, stand and base -->
+        <path
+            android:pathData="M36,50 A18,18 0 0 0 72,50 M54,68 L54,78 M44,80 L64,80"
+            android:strokeWidth="4.5"
+            android:strokeColor="#EEF1F8"
+            android:strokeLineCap="round" />
+        <!-- microphone head and grille -->
+        <path
+            android:fillColor="#FF4D8D"
+            android:pathData="M42,34 A12,12 0 0 1 66,34 L66,50 A12,12 0 0 1 42,50 Z" />
+        <path
+            android:pathData="M47,36 L61,36 M47,42 L61,42 M47,48 L61,48"
+            android:strokeWidth="2.5"
+            android:strokeColor="#B8235F"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

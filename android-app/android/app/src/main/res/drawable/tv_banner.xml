@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV home-screen banner (320 x 180 dp): the icon background, wider, with the logo in the middle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0F1124"
+        android:pathData="M0,0h320v180h-320z" />
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="70"
+                android:centerY="30"
+                android:endColor="#00FF4D8D"
+                android:gradientRadius="170"
+                android:startColor="#66FF4D8D"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="260"
+                android:centerY="160"
+                android:endColor="#002EC8FF"
+                android:gradientRadius="160"
+                android:startColor="#552EC8FF"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+    <!-- the logo (same drawing as ic_launcher_foreground), scaled up and centred -->
+    <group
+        android:pivotX="54"
+        android:pivotY="52"
+        android:scaleX="2.1"
+        android:scaleY="2.1"
+        android:translateX="106"
+        android:translateY="38">
+        <path
+            android:pathData="M75.3,29.1 A26,26 0 0 1 75.3,58.9 M32.7,29.1 A26,26 0 0 0 32.7,58.9"
+            android:strokeWidth="4"
+            android:strokeColor="#2EC8FF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M81,25.1 A33,33 0 0 1 81,62.9 M27,25.1 A33,33 0 0 0 27,62.9"
+            android:strokeAlpha="0.55"
+            android:strokeWidth="4"
+            android:strokeColor="#2EC8FF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M36,50 A18,18 0 0 0 72,50 M54,68 L54,78 M44,80 L64,80"
+            android:strokeWidth="4.5"
+            android:strokeColor="#EEF1F8"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FF4D8D"
+            android:pathData="M42,34 A12,12 0 0 1 66,34 L66,50 A12,12 0 0 1 42,50 Z" />
+        <path
+            android:pathData="M47,36 L61,36 M47,42 L61,42 M47,48 L61,48"
+            android:strokeWidth="2.5"
+            android:strokeColor="#B8235F"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

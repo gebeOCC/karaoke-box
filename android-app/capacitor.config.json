@@ -1,0 +1,12 @@
+{
+  "appId": "com.karaokebox.app",
+  "appName": "Karaoke Box",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK",
+      "hidden": false,
+      "insetsHandling": "disable"
+    }
+  }
+}
